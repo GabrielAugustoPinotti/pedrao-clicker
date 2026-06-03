@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pedrao Clicker Java Script</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="clicker-container">
+      <h1>Pedrao Clicker</h1>
+      <button id="clicker-button"></button>
+      <p>Dinheiros: <span id="click-count">0</span></p>
+    </div>
+
+    <div class="barra-lateral">
+      <h2>Upgrades</h2>
+      <div class="upgrade-list">
+        <!--assaltante-->
+        <button type="button" class="upgrade-item" id="upgrade-1">
+          <img src="upgrades/assaltante.png" alt="Assaltante" />
+          <div class="upgrade-text">
+            <p class="upgrade-title">Assaltante</p>
+            <p class="upgrade-cost">10 Dinheiros</p>
+          </div>
+        </button>
+        <div class="upgrade-amount">
+          <p>Quantos: <span id="upgrade-count-1">0</span></p>
+        </div>
+        <!--cavaleiro-->
+        <button type="button" class="upgrade-item" id="upgrade-2">
+          <img src="upgrades/cavaleiro.png" alt="Cavaleiro" />
+          <div class="upgrade-text">
+            <p class="upgrade-title">Cavaleiro</p>
+            <p class="upgrade-cost">45 Dinheiros</p>
+          </div>
+        </button>
+        <div class="upgrade-amount">
+          <p>Quantos: <span id="upgrade-count-2">0</span></p>
+        </div>
+        <!--soldado-->
+        <button type="button" class="upgrade-item" id="upgrade-3">
+          <img src="upgrades/soldado.png" alt="Soldado" />
+          <div class="upgrade-text">
+            <p class="upgrade-title">Soldado</p>
+            <p class="upgrade-cost">100 Dinheiros</p>
+          </div>
+        </button>
+        <div class="upgrade-amount">
+          <p>Quantos: <span id="upgrade-count-3">0</span></p>
+        </div>
+        <!--helicóptero-->
+        <button type="button" class="upgrade-item" id="upgrade-4">
+          <img src="upgrades/helicoptero.png" alt="Helicóptero" />
+          <div class="upgrade-text">
+            <p class="upgrade-title">Helicóptero</p>
+            <p class="upgrade-cost">500 Dinheiros</p>
+          </div>
+        </button>
+        <div class="upgrade-amount">
+          <p>Quantos: <span id="upgrade-count-4">0</span></p>
+        </div>
+        <!--godzilla-->
+        <button type="button" class="upgrade-item" id="upgrade-5">
+          <img src="upgrades/godzilla.png" alt="Godzilla" />
+          <div class="upgrade-text">
+            <p class="upgrade-title">Godzilla</p>
+            <p class="upgrade-cost">1000 Dinheiros</p>
+          </div>
+        </button>
+        <div class="upgrade-amount">
+          <p>Quantos: <span id="upgrade-count-5">0</span></p>
+        </div>
+        <!--bombaatomica-->
+        <button type="button" class="upgrade-item" id="upgrade-6">
+          <img src="upgrades/bombaatomica.png" alt="Bomba Atômica" />
+          <div class="upgrade-text">
+            <p class="upgrade-title">Bomba Atômica</p>
+            <p class="upgrade-cost">50000 Dinheiros</p>
+          </div>
+        </button>
+        <div class="upgrade-amount">
+          <p>Quantos: <span id="upgrade-count-6">0</span></p>
+        </div>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
