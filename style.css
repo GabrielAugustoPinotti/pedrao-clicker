@@ -1,11 +1,12 @@
 :root {
-  --primary-color: #3498db;
-  --secondary-color: #2ecc71;
+  --primary-color: #f50404e5;
+  --secondary-color: #e4e138dc;
 }
 body {
   font-family: Arial, sans-serif;
-  background-color: var(--primary-color);
-  color: var(--secondary-color);
+  background: url("boss/fundo2.jpg");
+  background-size: cover;
+  color: var(--primary-color);
   margin: 0;
   padding: 20px;
 }
@@ -23,7 +24,10 @@ body {
   width: 200px;
   height: 200px;
   transition: transform 0.2s ease;
+  border-radius: 50%;
+  border-style: none;
 }
+
 
 #clicker-button:hover {
   transform: scale(1.1);
@@ -66,7 +70,7 @@ body {
   align-items: center;
   gap: 12px;
   width: 100%;
-  background-color: rgba(255, 255, 255, 0.15);
+  background-color: rgba(228, 16, 16, 0.986);
   padding: 2px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
   border: none;
@@ -106,7 +110,7 @@ body {
 }
 
 .upgrade-item:hover {
-  background-color: rgba(255, 255, 255, 0.25);
+  background-color: rgba(5, 1, 1, 0.425);
   cursor: pointer;
 }
 
@@ -116,4 +120,13 @@ body {
   width: 100%;
   scrollbar-width: none;
   -ms-overflow-style: none;
+}
+
+.fundao {
+  background-color: var(--secondary-color);
+  width: min(320px, 90%);
+  margin: 0 auto 20px;
+  padding: 20px;
+  border-radius: 12px;
+  box-sizing: border-box;
 }

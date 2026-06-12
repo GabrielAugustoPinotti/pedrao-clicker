@@ -34,6 +34,8 @@ let upgradePreco4 = 500;
 let upgradePreco5 = 1000;
 let upgradePreco6 = 50000;
 
+document.getElementById("PoderdeClique").textContent = "Poder de clique: " + valorclique;
+
 button.addEventListener("click", () => {
   count += valorclique;
   countEl.textContent = count;
@@ -60,6 +62,7 @@ upgradeButton1.addEventListener("click", () => {
       upgradePrecoEl1.textContent = upgradePreco1 + " Dinheiros";
     upgradeCount1 += 1;
     valorclique += 1;
+    document.getElementById("PoderdeClique").textContent = "Poder de clique: " + valorclique;
     countEl.textContent = count;
     upgradeCountEl1.textContent = upgradeCount1;
   }
@@ -73,6 +76,7 @@ upgradeButton2.addEventListener("click", () => {
       upgradePrecoEl2.textContent = upgradePreco2 + " Dinheiros";
     upgradeCount2 += 1;
     valorclique += 4;
+    document.getElementById("PoderdeClique").textContent = "Poder de clique: " + valorclique;
     countEl.textContent = count;
     upgradeCountEl2.textContent = upgradeCount2;
   }
@@ -86,6 +90,7 @@ upgradeButton3.addEventListener("click", () => {
       upgradePrecoEl3.textContent = upgradePreco3 + " Dinheiros";
     upgradeCount3 += 1;
     valorclique += 7;
+    document.getElementById("PoderdeClique").textContent = "Poder de clique: " + valorclique;
     countEl.textContent = count;
     upgradeCountEl3.textContent = upgradeCount3;
   }
@@ -99,6 +104,7 @@ upgradeButton4.addEventListener("click", () => {
       upgradePrecoEl4.textContent = upgradePreco4 + " Dinheiros";
     upgradeCount4 += 1;
     valorclique += 10;
+    document.getElementById("PoderdeClique").textContent = "Poder de clique: " + valorclique;
     countEl.textContent = count;
     upgradeCountEl4.textContent = upgradeCount4;
   }
@@ -112,6 +118,7 @@ upgradeButton5.addEventListener("click", () => {
       upgradePrecoEl5.textContent = upgradePreco5 + " Dinheiros";
     upgradeCount5 += 1;
     valorclique += 15;
+    document.getElementById("PoderdeClique").textContent = "Poder de clique: " + valorclique;
     countEl.textContent = count;
     upgradeCountEl5.textContent = upgradeCount5;
   }
@@ -125,6 +132,7 @@ upgradeButton6.addEventListener("click", () => {
       upgradePrecoEl6.textContent = upgradePreco6 + " Dinheiros";
     upgradeCount6 += 1;
     valorclique += 60;
+    document.getElementById("PoderdeClique").textContent = "Poder de clique: " + valorclique;
     countEl.textContent = count;
     upgradeCountEl6.textContent = upgradeCount6;
   }
